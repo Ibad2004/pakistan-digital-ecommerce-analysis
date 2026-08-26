@@ -17,3 +17,4 @@ Thumbs.db
 
 # Raw/local data
 data/raw/
+data/processed/
